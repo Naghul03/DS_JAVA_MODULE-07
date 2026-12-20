@@ -18,8 +18,8 @@ To design and implement a class `NestedIterator` that flattens a nested list of 
 ```java
 /*
 program that removes all nodes from a linked list whose value matches a given integer (val) and returns the new head of the modified linked list.
-Developed by: Jyotshana S R
-RegisterNumber: 212224230111
+Developed by: N Naghul varshan
+RegisterNumber: 212224230173
 */
 import java.util.*;
 
